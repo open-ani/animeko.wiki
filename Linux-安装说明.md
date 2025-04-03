@@ -1,3 +1,5 @@
+# 安装依赖
+
 ## Ubuntu
 
 1. 安装图形库 `mesa-utils`
@@ -17,3 +19,18 @@ sudo apt-get install vlc
 sudo pacman -S --needed vlc
 ```
 或者参阅 https://wiki.archlinux.org/title/VLC_media_player#Installation
+
+
+# 启动 Animeko
+
+初次启动可能需要设置权限：
+```bash
+chmod a+x ./Animeko<tab 补全>
+```
+
+然后双击启动，或者使用命令行：
+```
+./Animeko<tab 补全>
+```
+
+

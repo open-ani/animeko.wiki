@@ -25,12 +25,12 @@ sudo pacman -S --needed vlc
 
 初次启动可能需要设置权限：
 ```bash
-chmod a+x ./Animeko<tab 补全>
+chmod a+x ./ani<tab 补全>
 ```
 
 然后双击启动，或者使用命令行：
 ```
-./Animeko<tab 补全>
+./ani<tab 补全>
 ```
 
 

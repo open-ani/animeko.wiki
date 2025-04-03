@@ -2,12 +2,12 @@
 
 1. 安装图形库 `mesa-utils`
 ```bash
-sudo apt install mesa-utils
+sudo apt-get install mesa-utils
 ```
 
 2. 安装 [VLC](https://www.videolan.org/vlc/#download)
 ```bash
-sudo snap install vlc
+sudo apt-get install vlc
 ```
 
 ## Arch Linux

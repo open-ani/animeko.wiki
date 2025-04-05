@@ -43,5 +43,5 @@ chmod a+x ./ani<tab 补全>
 - Arch Linux: [安装 GVFS](https://wiki.archlinux.org/title/Java#Java_applications_cannot_open_external_links)
 - Ubuntu: 安装 `gvfs-libs`
 
-> 感谢 @aimixsaka 协助
+> 感谢 @aimixsaka 提供此解决方案
 

@@ -1,0 +1,1 @@
+Some hints for developers

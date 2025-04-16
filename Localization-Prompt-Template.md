@@ -2,8 +2,7 @@
 
 ```
 Convert hard-coded strings in the following files to use resources:
-- MediaSourceConfigurationDefaults.kt
-- RefreshIndicatedHeadlineRow.kt 
+- 
 
 You should do file-by-file. For each file:
 
